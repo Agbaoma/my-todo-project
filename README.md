@@ -1,4 +1,56 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# 🧩 To-Do List App (Next.js + Tailwind + Framer Motion)
+
+A modern, interactive **To-Do List App** built with **Next.js**, **React**, and **Tailwind CSS**, featuring task persistence, dark mode, inline editing, and beautiful animations.
+
+![Todo App Screenshot](https://raw.githubusercontent.com/Agbaoma/my-todo-project/main/public/preview.png)
+
+---
+
+## 🚀 Live Demo
+👉 [View Deployed App](https://your-vercel-or-netlify-link-here)
+
+---
+
+## 🧠 Project Overview
+
+This app helps users manage daily tasks efficiently.  
+It allows adding, editing, deleting, completing, and filtering tasks — all with smooth animations and persistent local storage.
+
+### ✨ Features
+- ✅ Add, edit, delete tasks
+- 🌗 Dark mode toggle (saved in localStorage)
+- 💾 Task persistence with localStorage
+- 🎞️ Animated UI using **Framer Motion**
+- 🔍 Filter tasks: *All / Active / Completed*
+- ⚡ Built with **Next.js 14** and **Tailwind CSS**
+- 📱 Fully responsive & mobile-friendly
+
+---
+
+## 🛠️ Tech Stack
+
+| Technology | Purpose |
+|-------------|----------|
+| **Next.js** | React framework for fast and scalable apps |
+| **React** | Component-based UI |
+| **Tailwind CSS** | Utility-first styling |
+| **Framer Motion** | Smooth animations |
+| **Lucide React** | Clean vector icons |
+| **UUID** | Unique task IDs |
+
+---
+
+## 🧩 Installation & Setup
+
+1. **Clone the repository**
+   ```bash
+   git clone https://github.com/Agbaoma/my-todo-project.git
+   cd my-todo-project
+
+
+
+
+<!-- This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
 
 ## Getting Started
 
@@ -33,4 +85,4 @@ You can check out [the Next.js GitHub repository](https://github.com/vercel/next
 
 The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details. -->
